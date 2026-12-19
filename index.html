@@ -9,6 +9,9 @@
 <meta property="og:title" content="Economics is Life by Jonathan McMills Ewusi-Amoah">
 <meta property="og:description" content="A story of value, purpose, and the wealth that truly matters. Available on Amazon.">
 <meta property="og:image" content="img/share.png">
+<link rel="icon" href="favicon.ico" sizes="any">
+<link rel="icon" type="image/svg+xml" href="img/logo.svg">
+<link rel="apple-touch-icon" href="img/apple-touch-icon.png">
 <link rel="artifact-thumbnail" href="img/share.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -37,7 +40,11 @@ h2{font-size:clamp(32px,4.6vw,50px)}
 /* nav */
 nav{position:sticky;top:0;z-index:10;background:rgba(28,19,14,.92);backdrop-filter:blur(8px);color:var(--cream);border-bottom:1px solid rgba(212,170,82,.18)}
 nav .wrap{display:flex;align-items:center;gap:24px;min-height:64px;padding-inline:max(5vw,16px);max-width:none}
-.logo{font-family:"Cormorant Garamond",Georgia,serif;font-size:24px;font-weight:600;text-decoration:none;margin-right:auto}
+.logo{font-family:"Cormorant Garamond",Georgia,serif;font-size:24px;font-weight:600;text-decoration:none;margin-right:auto;display:inline-flex;align-items:center;gap:10px}
+.logo img{width:38px;height:38px}
+.logo span{white-space:nowrap}
+nav .btn{white-space:nowrap}
+@media(max-width:400px){.logo{font-size:21px;gap:8px}.logo img{width:32px;height:32px}}
 .logo i{color:var(--gold)}
 nav .links{display:flex;gap:22px}
 nav .links a{text-decoration:none;opacity:.85;font-size:15px}nav .links a:hover{opacity:1;color:var(--gold)}
@@ -123,7 +130,7 @@ footer a{color:var(--gold)}
 
 <nav>
   <div class="wrap">
-    <a class="logo" href="#top">Economics <i>is Life</i></a>
+    <a class="logo" href="#top"><img src="img/logo.svg" alt="JM logo" width="38" height="38"><span>Jonathan <i>McMills</i></span></a>
     <div class="links">
       <a href="#book">The book</a>
       <a href="#inside">Inside</a>
